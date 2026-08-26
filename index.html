@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vercel HTML 테스트</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f4f7ff, #e7ecff);
+      color: #222;
+    }
+    .card {
+      width: min(90%, 520px);
+      padding: 40px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+    h1 { margin-top: 0; font-size: 32px; }
+    p { color: #666; line-height: 1.6; }
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 10px;
+      background: #111;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.85; }
+    #message { margin-top: 20px; font-weight: bold; color: #315efb; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Vercel 배포 테스트</h1>
+    <p>이 파일은 HTML, CSS, JavaScript가 모두 들어있는 단일 <strong>index.html</strong> 파일입니다.</p>
+    <button id="testButton">JavaScript 테스트</button>
+    <div id="message">버튼을 눌러보세요.</div>
+  </main>
+  <script>
+    const button = document.getElementById("testButton");
+    const message = document.getElementById("message");
+    button.addEventListener("click", () => {
+      const now = new Date();
+      message.textContent = "JavaScript 정상 작동! 현재 시간: " + now.toLocaleTimeString("ko-KR");
+    });
+  </script>
+</body>
+</html>
